@@ -20,6 +20,8 @@ brew "herdr"
 brew "htop"
 # Tool to measure maximum TCP and UDP bandwidth
 brew "iperf"
+# Kubernetes command-line interface
+brew "kubernetes-cli"
 # Simple terminal UI for git commands
 brew "lazygit"
 # Ambitious Vim-fork focused on extensibility and agility
